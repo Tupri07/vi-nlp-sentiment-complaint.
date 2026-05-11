@@ -1,0 +1,28 @@
+{
+  "best_baselines": {
+    "sentiment": "lr",
+    "complaint": "svc"
+  },
+  "summary": {
+    "sentiment": {
+      "lr": {
+        "val_macro_f1": 0.6187503314686337,
+        "test_macro_f1": 0.5961559118801906
+      },
+      "svc": {
+        "val_macro_f1": 0.585591746741921,
+        "test_macro_f1": 0.5755212551071235
+      }
+    },
+    "complaint": {
+      "lr": {
+        "val_macro_f1": 0.8993401394422311,
+        "test_macro_f1": 0.8917579515124555
+      },
+      "svc": {
+        "val_macro_f1": 0.9143735322558364,
+        "test_macro_f1": 0.9140524967989756
+      }
+    }
+  }
+}

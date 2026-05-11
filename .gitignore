@@ -1,0 +1,3 @@
+checkpoints/*.pt 
+data/processed/ 
+__pycache__/ 

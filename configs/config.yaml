@@ -1,0 +1,76 @@
+baseline:
+  logistic_regression:
+    C: 1.0
+    class_weight: balanced
+    max_iter: 1000
+    multi_class: auto
+    solver: lbfgs
+  svc:
+    C: 1.0
+    class_weight: balanced
+    max_iter: 2000
+  tfidf:
+    max_features: 50000
+    min_df: 2
+    ngram_range:
+    - 1
+    - 2
+    sublinear_tf: true
+complaint_labels:
+  complaint: 1
+  no_complaint: 0
+data:
+  synthetic_samples: 2000
+  test_split: 0.15
+  use_synthetic: false
+  val_split: 0.15
+  viocd_test: data/raw/ViOCD/test.csv
+  viocd_train: data/raw/ViOCD/train.csv
+  viocd_val: data/raw/ViOCD/val.csv
+  vsmec_test: data/raw/VSMEC/test.csv
+  vsmec_train: data/raw/VSMEC/train.csv
+  vsmec_val: data/raw/VSMEC/val.csv
+evaluation:
+  error_analysis_samples: 50
+  primary_metric: macro_f1
+  report_all_metrics: true
+  save_confusion_matrix: true
+paths:
+  baseline_model_dir: checkpoints/baseline
+  checkpoint_dir: checkpoints
+  processed_data_dir: data/processed
+  raw_data_dir: data/raw
+  reports_dir: reports
+  samples_dir: data/samples
+phobert:
+  dropout: 0.1
+  freeze_base_layers: 0
+  hidden_size: 768
+  model_name: vinai/phobert-base
+preprocessing:
+  handle_teencode: true
+  lowercase: true
+  max_len: 128
+  normalize_unicode: true
+  remove_emoji: false
+  remove_repeated_chars: true
+  word_segment: true
+sentiment_labels:
+  negative: 1
+  neutral: 2
+  positive: 0
+training:
+  batch_size: 8
+  early_stopping_metric: macro_f1_sentiment
+  early_stopping_patience: 2
+  epochs: 10
+  gradient_accumulation_steps: 4
+  lambda_complaint: 0.5
+  learning_rate: 2.0e-05
+  max_grad_norm: 1.0
+  scheduler: linear_warmup
+  seed: 42
+  training_strategy: alternating
+  use_fp16: true
+  warmup_ratio: 0.1
+  weight_decay: 0.01

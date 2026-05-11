@@ -1,0 +1,6 @@
+{
+  "best_val_metric": 0.739171043829241,
+  "best_checkpoint": "checkpoints\\best_model.pt",
+  "test_sentiment_f1": 0.705619941731278,
+  "test_complaint_f1": 0.9402802491103203
+}
