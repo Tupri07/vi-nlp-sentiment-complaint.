@@ -5,7 +5,7 @@ Dự án này thực hiện việc phân loại đa nhiệm (Multi-task learning
 ## 👤 Thông tin sinh viên
 * **Họ và tên:** Nguyễn Hoàng Tú
 * **Trường:** Đại học Mở TP.HCM (HCMOU)
-* **Chuyên ngành:** Khoa học Dữ liệu và Toán học
+* **Chuyên ngành:** Khoa học Dữ liệu 
 
 ---
 
